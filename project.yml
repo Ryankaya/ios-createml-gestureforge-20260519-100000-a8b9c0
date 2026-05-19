@@ -1,0 +1,29 @@
+name: GestureForge
+options:
+  bundleIdPrefix: com.ryankaya
+  deploymentTarget:
+    iOS: "16.2"
+  xcodeVersion: "15.0"
+targets:
+  GestureForge:
+    type: application
+    platform: iOS
+    sources:
+      - GestureForge
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ryankaya.gestureforge
+        SWIFT_VERSION: 5.9
+        TARGETED_DEVICE_FAMILY: "1,2"
+        DEVELOPMENT_TEAM: ""
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    info:
+      path: GestureForge/Info.plist
+      properties:
+        NSMotionUsageDescription: "GestureForge uses motion sensors to record and classify your custom gestures."
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    entitlements:
+      path: GestureForge/GestureForge.entitlements

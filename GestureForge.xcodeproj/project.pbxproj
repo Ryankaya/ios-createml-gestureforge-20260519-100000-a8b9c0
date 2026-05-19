@@ -1,0 +1,402 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0231093CEA31B62BC6F978EC /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 075BD6EA78FCC3A682E50464 /* ContentView.swift */; };
+		224D5CA66AD9E4B2A2977E49 /* GestureForgeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3680C8070A6F4D4CEB489AC /* GestureForgeApp.swift */; };
+		227EA3D25E541E30193B7E74 /* TrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C049A99AB138435D54778E2D /* TrainingView.swift */; };
+		2F2E72DE756BB3F2239A60E8 /* MotionSample.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0BD364F4731A1FFB29802C8 /* MotionSample.swift */; };
+		37736A403AB4C82B85D92CBA /* PlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DBDD96FB21E12064708C7B /* PlayView.swift */; };
+		3A482A76DB650845B90FC3B4 /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31A7EF7A5A82A15DC61C38E /* RecordingView.swift */; };
+		4C8EC205BC35A482C970748F /* AudioSynthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DC10F1F809E3355FCE73692 /* AudioSynthService.swift */; };
+		59D6BC53DE39D06C799A8A15 /* GestureLibraryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CD8D196DA945B58747616A6 /* GestureLibraryViewModel.swift */; };
+		77A5B1DA58F5FE8381EE4C22 /* Gesture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 881A3BAF5F90B53E33D6B32C /* Gesture.swift */; };
+		9B2F63467B6F76F1BC459D67 /* PlayViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4116165D9897B9DC9F4788E /* PlayViewModel.swift */; };
+		AA5A1E7E609C86C5F391D1A2 /* RecordingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D6114B5AB48FD13AB8D9906 /* RecordingViewModel.swift */; };
+		B891FD92CFF43AD5A7558621 /* MotionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B69C58291DD923F6092102F5 /* MotionService.swift */; };
+		C3170EA826A7FEBF27D24C2F /* GestureMLService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796E1B76C06931FC52D147CC /* GestureMLService.swift */; };
+		D01B604AC2C86F50D6B7B75E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C4475E7E86617569F7775BC1 /* Assets.xcassets */; };
+		DAABA47E68DEE0C0DE5313EE /* TrainingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9FF897389B1BCE9ADE3DA1 /* TrainingViewModel.swift */; };
+		E12EA4D7E4D32E23487640E4 /* GestureLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FCF3B318EAC6F70E9E2C28E /* GestureLibraryView.swift */; };
+		E32F3A46ADC3751AC2D6A66A /* TrainingResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = B14DC4D3FE86ABB197F975AA /* TrainingResult.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		075BD6EA78FCC3A682E50464 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		08F2858C1B0B64CDECDC0555 /* GestureForge.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GestureForge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0DC10F1F809E3355FCE73692 /* AudioSynthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSynthService.swift; sourceTree = "<group>"; };
+		2C9FF897389B1BCE9ADE3DA1 /* TrainingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingViewModel.swift; sourceTree = "<group>"; };
+		4D6114B5AB48FD13AB8D9906 /* RecordingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingViewModel.swift; sourceTree = "<group>"; };
+		5CD8D196DA945B58747616A6 /* GestureLibraryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureLibraryViewModel.swift; sourceTree = "<group>"; };
+		77DBDD96FB21E12064708C7B /* PlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayView.swift; sourceTree = "<group>"; };
+		796E1B76C06931FC52D147CC /* GestureMLService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureMLService.swift; sourceTree = "<group>"; };
+		7FCF3B318EAC6F70E9E2C28E /* GestureLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureLibraryView.swift; sourceTree = "<group>"; };
+		881A3BAF5F90B53E33D6B32C /* Gesture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gesture.swift; sourceTree = "<group>"; };
+		98A922234C1666711CBA8166 /* GestureForge.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GestureForge.entitlements; sourceTree = "<group>"; };
+		A0BD364F4731A1FFB29802C8 /* MotionSample.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionSample.swift; sourceTree = "<group>"; };
+		A3680C8070A6F4D4CEB489AC /* GestureForgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureForgeApp.swift; sourceTree = "<group>"; };
+		B14DC4D3FE86ABB197F975AA /* TrainingResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingResult.swift; sourceTree = "<group>"; };
+		B69C58291DD923F6092102F5 /* MotionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionService.swift; sourceTree = "<group>"; };
+		C049A99AB138435D54778E2D /* TrainingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingView.swift; sourceTree = "<group>"; };
+		C31A7EF7A5A82A15DC61C38E /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
+		C4116165D9897B9DC9F4788E /* PlayViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayViewModel.swift; sourceTree = "<group>"; };
+		C4475E7E86617569F7775BC1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CDC3D584589F495E74B7699B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		24E7F0C0BA89326F39484770 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				075BD6EA78FCC3A682E50464 /* ContentView.swift */,
+				7FCF3B318EAC6F70E9E2C28E /* GestureLibraryView.swift */,
+				77DBDD96FB21E12064708C7B /* PlayView.swift */,
+				C31A7EF7A5A82A15DC61C38E /* RecordingView.swift */,
+				C049A99AB138435D54778E2D /* TrainingView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3C90468898E57349A5AA4899 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				5CD8D196DA945B58747616A6 /* GestureLibraryViewModel.swift */,
+				C4116165D9897B9DC9F4788E /* PlayViewModel.swift */,
+				4D6114B5AB48FD13AB8D9906 /* RecordingViewModel.swift */,
+				2C9FF897389B1BCE9ADE3DA1 /* TrainingViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		46030AB111E67B7FAC637323 /* GestureForge */ = {
+			isa = PBXGroup;
+			children = (
+				C4475E7E86617569F7775BC1 /* Assets.xcassets */,
+				98A922234C1666711CBA8166 /* GestureForge.entitlements */,
+				A3680C8070A6F4D4CEB489AC /* GestureForgeApp.swift */,
+				CDC3D584589F495E74B7699B /* Info.plist */,
+				56DBE1FD8FBFC93B1F0FD140 /* Models */,
+				8FE12777CF752229801F0C09 /* Services */,
+				3C90468898E57349A5AA4899 /* ViewModels */,
+				24E7F0C0BA89326F39484770 /* Views */,
+			);
+			path = GestureForge;
+			sourceTree = "<group>";
+		};
+		56DBE1FD8FBFC93B1F0FD140 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				881A3BAF5F90B53E33D6B32C /* Gesture.swift */,
+				A0BD364F4731A1FFB29802C8 /* MotionSample.swift */,
+				B14DC4D3FE86ABB197F975AA /* TrainingResult.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8FE12777CF752229801F0C09 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0DC10F1F809E3355FCE73692 /* AudioSynthService.swift */,
+				796E1B76C06931FC52D147CC /* GestureMLService.swift */,
+				B69C58291DD923F6092102F5 /* MotionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C1A2179F560CC39FDE66DAD3 = {
+			isa = PBXGroup;
+			children = (
+				46030AB111E67B7FAC637323 /* GestureForge */,
+				CFC840EF922529FA155AED02 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CFC840EF922529FA155AED02 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				08F2858C1B0B64CDECDC0555 /* GestureForge.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E5CDA75355B2898418C12788 /* GestureForge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0816BE96850F87727BB0DEE3 /* Build configuration list for PBXNativeTarget "GestureForge" */;
+			buildPhases = (
+				DC20BE8A9895B09D7B10AA29 /* Sources */,
+				3ACDD767E412D1831C6E205E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GestureForge;
+			packageProductDependencies = (
+			);
+			productName = GestureForge;
+			productReference = 08F2858C1B0B64CDECDC0555 /* GestureForge.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E499C6BD5F25EE71AAA30CAC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					E5CDA75355B2898418C12788 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 92841761410C535931C9FA7D /* Build configuration list for PBXProject "GestureForge" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C1A2179F560CC39FDE66DAD3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E5CDA75355B2898418C12788 /* GestureForge */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3ACDD767E412D1831C6E205E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D01B604AC2C86F50D6B7B75E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DC20BE8A9895B09D7B10AA29 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C8EC205BC35A482C970748F /* AudioSynthService.swift in Sources */,
+				0231093CEA31B62BC6F978EC /* ContentView.swift in Sources */,
+				77A5B1DA58F5FE8381EE4C22 /* Gesture.swift in Sources */,
+				224D5CA66AD9E4B2A2977E49 /* GestureForgeApp.swift in Sources */,
+				E12EA4D7E4D32E23487640E4 /* GestureLibraryView.swift in Sources */,
+				59D6BC53DE39D06C799A8A15 /* GestureLibraryViewModel.swift in Sources */,
+				C3170EA826A7FEBF27D24C2F /* GestureMLService.swift in Sources */,
+				2F2E72DE756BB3F2239A60E8 /* MotionSample.swift in Sources */,
+				B891FD92CFF43AD5A7558621 /* MotionService.swift in Sources */,
+				37736A403AB4C82B85D92CBA /* PlayView.swift in Sources */,
+				9B2F63467B6F76F1BC459D67 /* PlayViewModel.swift in Sources */,
+				3A482A76DB650845B90FC3B4 /* RecordingView.swift in Sources */,
+				AA5A1E7E609C86C5F391D1A2 /* RecordingViewModel.swift in Sources */,
+				E32F3A46ADC3751AC2D6A66A /* TrainingResult.swift in Sources */,
+				227EA3D25E541E30193B7E74 /* TrainingView.swift in Sources */,
+				DAABA47E68DEE0C0DE5313EE /* TrainingViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3EC550ABB6C85714FC69B61A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		52338EA063C1FBADC4E7A4E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GestureForge/GestureForge.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = GestureForge/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.gestureforge;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		927AD6118831E31137A92D78 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AB1232FAB8CE13BAF51B9866 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GestureForge/GestureForge.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = GestureForge/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.gestureforge;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0816BE96850F87727BB0DEE3 /* Build configuration list for PBXNativeTarget "GestureForge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				52338EA063C1FBADC4E7A4E7 /* Debug */,
+				AB1232FAB8CE13BAF51B9866 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		92841761410C535931C9FA7D /* Build configuration list for PBXProject "GestureForge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				927AD6118831E31137A92D78 /* Debug */,
+				3EC550ABB6C85714FC69B61A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E499C6BD5F25EE71AAA30CAC /* Project object */;
+}
